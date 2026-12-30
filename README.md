@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Ankit Kumar — Full-Stack Software Engineer"/>
+<img src="./hero.svg" width="100%" alt="Ankit Kumar — Full-Stack Software Engineer"/>
 
 <br/><br/>
 
@@ -12,15 +12,15 @@
 
 <br/><br/>
 
-<img src="./assets/git_log.svg" width="100%" alt="Engineering Timeline — git log"/>
+<img src="./git_log.svg" width="100%" alt="Engineering Timeline — git log"/>
 
 <br/><br/>
 
-<img src="./assets/stack.svg" width="100%" alt="Engineering Stack"/>
+<img src="./stack.svg" width="100%" alt="Engineering Stack"/>
 
 <br/><br/>
 
-<img src="./assets/projects.svg" width="100%" alt="Featured Production Systems"/>
+<img src="./projects.svg" width="100%" alt="Featured Production Systems"/>
 
 <br/><br/>
 
@@ -34,6 +34,6 @@
 
 <br/><br/>
 
-<img src="./assets/terminal_footer.svg" width="100%" alt="git push origin main"/>
+<img src="./terminal_footer.svg" width="100%" alt="git push origin main"/>
 
 </div>
