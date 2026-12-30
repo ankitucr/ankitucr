@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" fill="none">
+  <rect width="900" height="232" rx="14" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="28" y="34" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.5">GIT LOG --GRAPH --DECORATE</text>
+  <line x1="28" y1="46" x2="872" y2="46" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Vertical graph line -->
+  <line x1="42" y1="68" x2="42" y2="204" stroke="#334155" stroke-width="2.5"/>
+
+  <!-- Commit 1 -->
+  <circle cx="42" cy="70" r="6" fill="#00E676"/>
+  <text x="64" y="74" fill="#00E676" font-family="ui-monospace, monospace" font-size="12" font-weight="700">9f2e1a4</text>
+  <text x="132" y="74" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">Shipped Haal Chaal live on PhonePe Appstore &amp; Uptodown (Flutter + WebRTC + AWS)</text>
+  <rect x="742" y="59" width="128" height="20" rx="10" fill="#09291e" stroke="#00E676" stroke-width="1"/>
+  <text x="806" y="73" text-anchor="middle" fill="#00E676" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">HEAD -&gt; main</text>
+
+  <!-- Commit 2 -->
+  <circle cx="42" cy="104" r="6" fill="#A78BFA"/>
+  <text x="64" y="108" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="12" font-weight="700">7c8d3b1</text>
+  <text x="132" y="108" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">Architected Pika Active — pure-Python local-first AI engine (740+ pytest, Ed25519)</text>
+  <rect x="768" y="93" width="102" height="20" rx="10" fill="#1e1535" stroke="#A78BFA" stroke-width="1"/>
+  <text x="819" y="107" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">feat/pika-ai</text>
+
+  <!-- Commit 3 -->
+  <circle cx="42" cy="138" r="6" fill="#38BDF8"/>
+  <text x="64" y="142" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">4a1b9c6</text>
+  <text x="132" y="142" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">Launched Velqur multi-domain web ecosystem &amp; zero-touch JSON browser utilities hub</text>
+  <rect x="768" y="127" width="102" height="20" rx="10" fill="#0c2a3a" stroke="#38BDF8" stroke-width="1"/>
+  <text x="819" y="141" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">feat/velqur</text>
+
+  <!-- Commit 4 -->
+  <circle cx="42" cy="172" r="6" fill="#F59E0B"/>
+  <text x="64" y="176" fill="#F59E0B" font-family="ui-monospace, monospace" font-size="12" font-weight="700">2e5f0d8</text>
+  <text x="132" y="176" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">5+ yrs mission-critical power plant fault diagnostics &amp; technical operations (NTPC site)</text>
+  <rect x="774" y="161" width="96" height="20" rx="10" fill="#2c1d0b" stroke="#F59E0B" stroke-width="1"/>
+  <text x="822" y="175" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">ops/career</text>
+
+  <!-- Commit 5 -->
+  <circle cx="42" cy="204" r="6" fill="#FB7185"/>
+  <text x="64" y="208" fill="#FB7185" font-family="ui-monospace, monospace" font-size="12" font-weight="700">0b3a7e2</text>
+  <text x="132" y="208" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13">B.Sc. (Physics, Chemistry &amp; Mathematics) — CSJM University, Kanpur (First Division)</text>
+  <rect x="794" y="193" width="76" height="20" rx="10" fill="#2f111c" stroke="#FB7185" stroke-width="1"/>
+  <text x="832" y="207" text-anchor="middle" fill="#FB7185" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">init/bsc</text>
+</svg>
